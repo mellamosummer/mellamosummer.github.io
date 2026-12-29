@@ -1,0 +1,96 @@
+---
+pagetitle: "Summer Blanco"
+page-layout: full
+title-block-banner: false
+comments: false
+
+listing: 
+  - id: recent-blog-listing
+    contents:
+      - "blog/*/*.qmd"
+      - "blog/*/*.md"
+    sort: "date desc"
+    type: grid
+    grid-columns: 3
+    image-height: "200px"
+    max-description-length: 100
+    max-items: 3
+    page-size: 3
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    fields: [title, image, description, date]
+  
+  - id: recent-paper-listing
+    contents:
+      - "papers/*/*.qmd"
+      - "papers/*/*.md"
+    sort: "date desc"
+    type: grid
+    grid-columns: 3
+    image-height: "200px"
+    max-description-length: 100
+    max-items: 3
+    page-size: 3
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    fields: [title, image, description, date]
+---
+
+```{=html}
+<div class="site-hero mb-5">
+  <div class="site-intro">
+    <h1 class="site-title text-primary mt-0 fw-lighter text-center text-sm-start">
+      Summer
+      <span class="nowrap">Blanco</span>
+    </h1>
+
+    <div class="social-icon-links my-3">
+      <a 
+        class="link-primary" 
+        href="mailto:sblanco@fieldmuseum.org"
+        title="sblanco@fieldmuseum.org"
+        target="_blank"
+        rel="noopener"
+      >
+        <i class="fas fa-envelope fa-lg fa-fw"></i>
+        Email Me     
+      </a>
+
+      <a 
+        class="link-primary" 
+        href="/Users/summerblanco/Desktop/Github/srb-blog/CV_12_22_2026.pdf"
+        title="Summer Blanco-CV"
+        target="_blank"
+        rel="noopener"
+      >
+        <i class="fas fa-file-pdf fa-lg fa-fw"></i>
+        CV  
+      </a>
+    </div>
+
+    <p class="site-intro fs-5">
+      I’m a <strong>Postdoctoral Researcher</strong> in the Grainger Center for Bioinformatics at the <strong>Field Museum of Natural History</strong>. I completed my PhD in Plant Biology at the University of Georgia in May 2026, under the supervision of Dr. Jim Leebens-Mack & Dr. Tati Russo-Tait. I am broadly interested in plant genome evolution & broadening participation in STEM.
+    </p>
+    <a class="mt4 action text" href="/about/about.qmd"><em>More about me here</em> →</a>
+  </div>
+  <div class="hero-photo">
+    <img src="R0001893.JPEG" alt="Portrait of Summer Blanco">
+  </div>
+<style>
+  .listing-item-img-placeholder { display: none !important; }
+</style>
+</div>
+```
+
+## News & [Updates](/blog/blog.qmd)
+
+::: {#recent-blog-listing}
+:::
+
+
+## Recent [Publications](/papers/papers.qmd)
+
+::: {#recent-paper-listing}
+:::

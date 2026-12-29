@@ -1,0 +1,35 @@
+---
+title: "Comparative transcriptomics of Venus flytrap (Dionaea muscipula) across stages of prey capture and digestion"
+author:
+  - Jeremy D. Rentsch
+  - <strong>Summer Blanco</strong>
+  - Jim H. Leebens-Mack
+date: "2024-08-12"
+slug: "venus-fly-trap-2024"
+categories: ["Article"]
+description: ""
+summary: 
+image: "journal.pone.0305117.g003.PNG"
+---
+
+
+::: {.post-image}
+![](journal.pone.0305117.g003.PNG){fig-alt="Gene co-expression analysis"}
+:::
+
+## Abstract
+The Venus flytrap, Dionaea muscipula, is perhaps the world’s best-known botanical carnivore. The act of prey capture and digestion along with its rapidly closing, charismatic traps make this species a compelling model for studying the evolution and fundamental biology of carnivorous plants. There is a growing body of research on the genome, transcriptome, and digestome of Dionaea muscipula, but surprisingly limited information on changes in trap transcript abundance over time since feeding. Here we present the results of a comparative transcriptomics project exploring the transcriptomic changes across seven timepoints in a 72-hour time series of prey digestion and three timepoints directly comparing triggered traps with and without prey items. We document a dynamic response to prey capture including changes in abundance of transcripts with Gene Ontology (GO) annotations related to digestion and nutrient uptake. Comparisons of traps with and without prey documented 174 significantly differentially expressed genes at 1 hour after triggering and 151 genes with significantly different abundances at 24 hours. Approximately 50% of annotated protein-coding genes in Venus flytrap genome exhibit change (10041 of 21135) in transcript abundance following prey capture. Whereas peak abundance for most of these genes was observed within 3 hours, an expression cluster of 3009 genes exhibited continuously increasing abundance over the 72-hour sampling period, and transcript for these genes with GO annotation terms including both catabolism and nutrient transport may continue to accumulate beyond 72 hours.
+
+
+<div class="article-links">
+  <a 
+    class="article-link"
+    href="https://doi.org/10.1371/journal.pone.0305117"
+    aria-label="Open article DOI"
+    target="_blank"
+    rel="noopener"
+  >
+    {{< fa solid link >}}
+    <span> DOI </span>
+  </a>
+</div>

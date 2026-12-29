@@ -1,0 +1,36 @@
+---
+title: "Teaching"
+---
+
+## My teaching philosophy
+
+<strong>My teaching philosophy is informed by my training in biology education research. </strong>
+
+As an instructor, I implement a backwards design approach to course design: aligning classroom activities, content delivery, and assessments to meet clear course learning goals.
+
+While learning goals should align with department/university degree requirements, I also use my classroom space to support students in developing skills that will support their long-term career goals. This means incorporating activities that support students in building strong study skills, learning how to work in group settings, and communicating what they've learned outside of a university setting.
+
+Finally, to cultivate a positive learning environment, I  use evidence-based, inclusive teaching practices* in my teaching, such as: learning students names; asking for multiple hands and multiple voices in large group discussions; using wait time to encourage student participation; and incorporating think-pair-share activities.
+
+*Tanner KD. Structure matters: twenty-one teaching strategies to promote student engagement and cultivate classroom equity. CBE Life Sci Educ. 2013 Fall;12(3):322-31. doi: 10.1187/cbe.13-06-0115. 
+
+## Courses I have taught
+
+**Instructor of record**
+
+Principles of Biology II Laboratory
+Fall 2022, Spring 2026 (UGA)
+
+**Graduate teaching assistant**
+
+Flowers,
+Spring 2023 (UGA)
+
+Bioinformatics and Omics,
+Fall 2025 (UGA)
+
+**Software Carpentries**
+
+Spring 2026 Lead instructor, Introduction to Unix & R for Reproducible Scientific Analysis, Software Carpentries Workship, UGA
+
+Fall 2024 Helper, Reproducible Data Analysis with R, Software Carpentries Workship, Fort Valley State University
