@@ -76,7 +76,7 @@ listing:
     <a class="mt4 action text" href="/about/about.qmd"><em>More about me here</em> →</a>
   </div>
   <div class="hero-photo">
-    <img src="https://github.com/mellamosummer/mellamosummer.github.io/blob/master/R0001893.jpeg" alt="Portrait of Summer Blanco">
+    <img src="R0001893.jpeg" alt="Portrait of Summer Blanco">
   </div>
 <style>
   .listing-item-img-placeholder { display: none !important; }
