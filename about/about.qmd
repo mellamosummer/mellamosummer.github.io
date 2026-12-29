@@ -8,7 +8,7 @@ format:
       sidebar-width: 200px
       margin-width: 200px
 about:
-  image: summer.jpeg
+  image: https://github.com/mellamosummer/mellamosummer.github.io/blob/master/about/summer.jpg
   template: trestles
   id: hero-heading
   links:
@@ -17,7 +17,7 @@ about:
       url: "mailto:sblanco@fieldmuseum.org"
     - text: Curriculum Vitae
       icon: filetype-pdf
-      url: "CV_12_22_2026.pdf"
+      url: "https://github.com/mellamosummer/mellamosummer.github.io/blob/master/CV_12_22_2026.pdf"
 ---
 
 ## My Training/Journey
