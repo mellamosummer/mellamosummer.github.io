@@ -1,0 +1,31 @@
+[
+  {
+    "listing": "/blog/blog.html",
+    "items": [
+      "/blog/2026-new-job/index.html",
+      "/blog/2026-phdone/index.html",
+      "/blog/2026-racial-ideology/index.html",
+      "/blog/2026-NHB-political-action/index.html"
+    ]
+  },
+  {
+    "listing": "/papers/papers.html",
+    "items": [
+      "/papers/2027-SIMI-ROOTSHOOT/index.html",
+      "/papers/2026-engineering-equity/index.html",
+      "/papers/2024-venus-fly-trap/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/blog/2026-new-job/index.html",
+      "/blog/2026-phdone/index.html",
+      "/blog/2026-racial-ideology/index.html",
+      "/blog/2026-NHB-political-action/index.html",
+      "/papers/2027-SIMI-ROOTSHOOT/index.html",
+      "/papers/2026-engineering-equity/index.html",
+      "/papers/2024-venus-fly-trap/index.html"
+    ]
+  }
+]

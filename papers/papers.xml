@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Summer Blanco</title>
+<link>https://summerblanco.com/papers/papers.html</link>
+<atom:link href="https://summerblanco.com/papers/papers.xml" rel="self" type="application/rss+xml"/>
+<description>Recent work
+</description>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Fri, 01 Jan 2027 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>Social Identity Matters in Mentoring</title>
+  <dc:creator>&lt;strong&gt;Summer Blanco&lt;/strong&gt;</dc:creator>
+  <dc:creator>Nicole Cabrera-Salazar</dc:creator>
+  <dc:creator>Marcia Puig-lluch</dc:creator>
+  <dc:creator>et al.</dc:creator>
+  <link>https://summerblanco.com/papers/2027-SIMI-ROOTSHOOT/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="post-image">
+<p><img src="https://summerblanco.com/papers/2027-SIMI-ROOTSHOOT/Mentoring Working Group Timeline (2000 x 800 px).png" class="img-fluid" alt="Main figure of manuscript -- timeline of working group that developed the curriculum"></p>
+</div>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p>While mentorship is widely recognized as a critical mechanism for supporting racially minoritized trainees in STEM, mentoring relationships can inadvertently reinforce rather than disrupt existing racial inequities. Academic societies, which hold unique influence over disciplinary norms, are particularly well positioned to address this issue. The NSF-funded Rooting Out Oppression Together and Sharing Our Outcomes Transparently (ROOT&amp;SHOOT) Research Coordination Network, comprised of six major plant science societies, organized a working group of plant scientists across career stages, subdisciplines, and identities to address these challenges. Here, we present the process and product of that work: the Social Identity Matters in Mentoring program (SIMI Mentoring), a free, online, cohort-based course designed to cultivate culturally responsive mentoring practices in the plant sciences. The seven-module SIMI Mentoring curriculum includes self-reflection activities, realistic case studies, and facilitated group discussions that support mentors at all stages in critically examining their mentoring practices. In addition to the curriculum, we provide materials necessary for training facilitators. We offer this program not only as a practical resource but as a model for disciplinary societies seeking to mobilize their members to advance equity.</p>
+<div class="article-links">
+<p><a class="article-link" href="https://doi.org/10.7554/eLife.113705ß" aria-label="Open article DOI" target="_blank" rel="noopener"> <i class="fa-solid fa-link" aria-label="link"></i> <span> DOI </span> </a></p>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>Article</category>
+  <guid>https://summerblanco.com/papers/2027-SIMI-ROOTSHOOT/</guid>
+  <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate>
+  <media:content url="https://summerblanco.com/papers/2027-SIMI-ROOTSHOOT/Mentoring Working Group Timeline (2000 x 800 px).png" medium="image" type="image/png" height="58" width="144"/>
+</item>
+<item>
+  <title>“I don’t have White privilege, but I definitely do have a Latino privilege”: How Latinas negotiate racial identity and navigate hegemonic ideologies in engineering</title>
+  <dc:creator>&lt;strong&gt;Summer Blanco&lt;/strong&gt;</dc:creator>
+  <dc:creator>Jessica Ortega</dc:creator>
+  <dc:creator>Tati Russo-Tait</dc:creator>
+  <link>https://summerblanco.com/papers/2026-engineering-equity/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p>My first first-author paper from my PhD!</p>
+<p>
+<strong>Background</strong>
+</p><p>
+</p><p>The complexities of Latino/a/e/x racial identity remain underexplored in the context of engineering education. Here, we examine the experiences of five Latinas with engineering aspirations, focusing on how they understand their racialized identities and racial inequity in STEM.</p>
+<p>
+<strong>Purpose</strong>
+</p><p>
+</p><p>To attend to the within-group heterogeneity in the Latino/a/e/x population in engineering and examine how this diversity shapes sensemaking about race and racial inequity. We leverage a longitudinal dataset to gain insight into what factors impact participants’ critical consciousness over time.</p>
+<p>
+<strong>Method</strong>
+</p><p>
+</p><p>Grounded in Critical Race Theory, we performed a secondary thematic analysis of 3 years of interviews with five Latinas with engineering aspirations. Drawing on Bonilla Silva’s Tri-Racial hierarchy and Freire’s Critical Consciousness frameworks, we explored how Latinos/as/es/xs’ positioning in the US racial hierarchy supports or hinders their critical consciousness development.</p>
+<p>
+<strong>Results</strong>
+</p><p>
+</p><p>Participants’ skin color, language, and parents’ country of origin were salient aspects of how they understood their racial identity, which positioned them as either White, racially ambiguous, or brown. This shaped their experiences in engineering spaces, engagement with hegemonic STEM narratives, and perceptions of racial inequities. We found that the COVID-19 pandemic and systemic racism in 2020 prompted an important shift in their critical consciousness development.</p>
+<p>
+<strong>Conclusions</strong>
+</p><p>
+</p><p>Our findings have implications for research and practice. Researchers should consider (i) employing critical and intersectional frameworks to historicize and contextualize Latino/a/e/x racial identity and dispel the “myth of the monolith”, and (ii) developing interventions that disrupt color-evasive rhetoric/practices and support the critical consciousness raising of STEM faculty and students.</p>
+<div class="article-links">
+<p><a class="article-link" href="https://doi.org/10.1002/jee.70060" aria-label="Open article DOI" target="_blank" rel="noopener"> <i class="fa-solid fa-link" aria-label="link"></i> <span> DOI </span> </a></p>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>Article</category>
+  <guid>https://summerblanco.com/papers/2026-engineering-equity/</guid>
+  <pubDate>Tue, 24 Mar 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Comparative transcriptomics of Venus flytrap (Dionaea muscipula) across stages of prey capture and digestion</title>
+  <dc:creator>Jeremy D. Rentsch</dc:creator>
+  <dc:creator>&lt;strong&gt;Summer Blanco&lt;/strong&gt;</dc:creator>
+  <dc:creator>Jim H. Leebens-Mack</dc:creator>
+  <link>https://summerblanco.com/papers/2024-venus-fly-trap/</link>
+  <description><![CDATA[ 
+
+
+
+
+<div class="post-image">
+<p><img src="https://summerblanco.com/papers/2024-venus-fly-trap/journal.pone.0305117.g003.PNG" class="img-fluid" alt="Gene co-expression analysis"></p>
+</div>
+<section id="abstract" class="level2">
+<h2 class="anchored" data-anchor-id="abstract">Abstract</h2>
+<p>The Venus flytrap, Dionaea muscipula, is perhaps the world’s best-known botanical carnivore. The act of prey capture and digestion along with its rapidly closing, charismatic traps make this species a compelling model for studying the evolution and fundamental biology of carnivorous plants. There is a growing body of research on the genome, transcriptome, and digestome of Dionaea muscipula, but surprisingly limited information on changes in trap transcript abundance over time since feeding. Here we present the results of a comparative transcriptomics project exploring the transcriptomic changes across seven timepoints in a 72-hour time series of prey digestion and three timepoints directly comparing triggered traps with and without prey items. We document a dynamic response to prey capture including changes in abundance of transcripts with Gene Ontology (GO) annotations related to digestion and nutrient uptake. Comparisons of traps with and without prey documented 174 significantly differentially expressed genes at 1 hour after triggering and 151 genes with significantly different abundances at 24 hours. Approximately 50% of annotated protein-coding genes in Venus flytrap genome exhibit change (10041 of 21135) in transcript abundance following prey capture. Whereas peak abundance for most of these genes was observed within 3 hours, an expression cluster of 3009 genes exhibited continuously increasing abundance over the 72-hour sampling period, and transcript for these genes with GO annotation terms including both catabolism and nutrient transport may continue to accumulate beyond 72 hours.</p>
+<div class="article-links">
+<p><a class="article-link" href="https://doi.org/10.1371/journal.pone.0305117" aria-label="Open article DOI" target="_blank" rel="noopener"> <i class="fa-solid fa-link" aria-label="link"></i> <span> DOI </span> </a></p>
+</div>
+
+
+</section>
+
+ ]]></description>
+  <category>Article</category>
+  <guid>https://summerblanco.com/papers/2024-venus-fly-trap/</guid>
+  <pubDate>Mon, 12 Aug 2024 00:00:00 GMT</pubDate>
+  <media:content url="https://summerblanco.com/papers/2024-venus-fly-trap/journal.pone.0305117.g003.PNG" medium="image" height="128" width="144"/>
+</item>
+</channel>
+</rss>
