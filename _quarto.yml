@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - about/summer.jpeg
+    - R0001893.jpeg
     - CV_12_22_2026.pdf
     - CNAME
 
