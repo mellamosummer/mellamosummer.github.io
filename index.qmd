@@ -84,13 +84,12 @@ listing:
 </div>
 ```
 
-## News & [Updates](/blog/blog.qmd)
-
-::: {#recent-blog-listing}
-:::
-
-
 ## Recent [Publications](/papers/papers.qmd)
 
 ::: {#recent-paper-listing}
+:::
+
+## News & [Updates](/blog/blog.qmd)
+
+::: {#recent-blog-listing}
 :::
