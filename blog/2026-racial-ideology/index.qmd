@@ -1,0 +1,30 @@
+---
+title: "Check out our commentary in Science!"
+author:
+  - Tati Russo-Tait
+  - <strong>Summer Blanco</strong>
+  - Eduardo Bonilla-Silva
+date: "2025-07-17"
+slug: "science-color-evasion-2025"
+categories: ["Commentary"]
+description: ""
+summary: 
+image: false
+---
+
+A commentary in Science on how the Trump administration is weaponizing color-evasive ideology (i.e., "not seeing race") to attack the civil rights of Black, Latino/a/e/x, Indigenous, Queer, Trans, and Disabled people.
+
+"<strong>US should reject color-blind racial ideology<strong/>"
+
+<div class="article-links">
+  <a 
+    class="article-link"
+    href="10.1126/science. ady795"
+    aria-label="Open article DOI"
+    target="_blank"
+    rel="noopener"
+  >
+    {{< fa solid link >}}
+    <span> DOI </span>
+  </a>
+</div>

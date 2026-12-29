@@ -1,0 +1,41 @@
+---
+title: "About me"
+page-layout: full
+format:
+  html:
+    grid:
+      body-width: 1400px
+      sidebar-width: 200px
+      margin-width: 200px
+about:
+  image: summer.jpeg
+  template: trestles
+  id: hero-heading
+  links:
+    - text: Email me
+      icon: envelope-paper
+      url: "mailto:sblanco@fieldmuseum.org"
+    - text: Curriculum Vitae
+      icon: filetype-pdf
+      url: "CV_12_22_2026.pdf"
+---
+
+## My Training/Journey
+
+I have a somewhat unusual training! I grew up in Covina, CA, and earned my Bachelor's degree in Biology (Botany option) in 2020 from Cal Poly Pomona (about 15 minutes from home!). After earning my BS, I moved to East Lansing, Michigan, where I gained research experience in the lab of Dr. Erich Grotewold as a part of the <a href="https://bmb.natsci.msu.edu/graduate-program/post-baccalaureate-programs/sigue/index.aspx"> SIGUE </a> postbaccalaureate training program. This experience motivated me to pursue graduate school, and I went on to pursue my PhD in Plant Biology at the University of Georgia. During that time, I learned about <a href="https://ils.uga.edu/faculty/by-interdisciplinary-groups/biology-education-research/"> Biology Education Research </a>, which led me to change course mid-PhD and dedicate one of my dissertation chapters to studying how racially minoritized students experience and navigate their STEM training. This is not uncommon at UGA, and it has it's own dedicated name -- a "split dissertation", as half of my time was spent in the Department of Plant Biology studying polyploidy and genome evolution in the plant genus, Geranium.
+
+## Research interests
+<strong><p>Genome evolution in non-model plant and fungal  research systems<p/></strong>
+During my PhD I studied polyploidy and genome evolution in the genus, Geranium, with a focus on the cosmopolitan species, G. maculatum. I used the Angiosperm353 bait set to update the phylogeny for the group, and generated a high-quality reference genome for G. maculatum. By comparing this genome to others in the group, we showed strong evidence for a recent allopolyploid event in the group (on top of
+an ancient Geraniaceae-wide whole genome duplication event).
+
+Now in my role as a postdoc, I am bringing this experience to a new (to me!) system -- lichens. We're using genomics to understand what drives differences in reproductive mode in the beard lichen species-pair, Usnea florida and Usnea subfloridana. 
+
+<strong><p>Asset-based STEM education research<p/></strong>
+
+In addition to my genomics research program, I actively maintain research projects in STEM education. Most of this work uses asset-based frameworks (i.e., funds of knowledge, community cultural wealth) to reframe the way we talk about how we can best support Black, Latino/a/e/x, and Indigenous students. 
+
+I am currently funded by the Rooting out oppression & Sharing our outcomes transparently (ROOT&SHOOT) Research Coordination Network as a research consultant. In this role, I have interviewed ~40 plant science society members across career stages and identity groups. This work importantly brings to light how racism continues to exclude BIPOC in the plant sciences, and how despite this, people of color find ways to thrive in and innovate the discipline.
+
+
+

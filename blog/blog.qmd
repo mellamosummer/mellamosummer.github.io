@@ -1,0 +1,20 @@
+---
+title: "News and updates!"
+description: Life updates and other things.
+page-layout: full
+title-block-banner: false
+comments: false
+
+listing:
+  contents:
+    - "**/*.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: true
+  filter-ui: true
+  fields: [date, title, description, categories]
+  feed:
+    categories: [R]
+
+---

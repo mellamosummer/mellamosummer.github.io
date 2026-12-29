@@ -1,0 +1,30 @@
+---
+title: "Check out our commentary in Nature!"
+author:
+  - Tati Russo-Tait
+  - <strong>Summer Blanco</strong>
+  - Eduardo Bonilla-Silva
+date: "2025-03"
+slug: "NHB-political-action-2026"
+categories: ["Commentary"]
+description: ""
+summary:
+image: false
+---
+
+A call to action in response to the Trump administration's and DOGE's termination of research and workforce development grants related to diversity, equity, and inclusion (DEI).
+
+"<strong> Political action is now crucial for US scientists <strong/>"
+
+<div class="article-links">
+  <a 
+    class="article-link"
+    href="https://doi.org/10.1038/s41562-026-02406-7"
+    aria-label="Open article DOI"
+    target="_blank"
+    rel="noopener"
+  >
+    {{< fa solid link >}}
+    <span> DOI </span>
+  </a>
+</div>

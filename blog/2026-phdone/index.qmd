@@ -1,0 +1,17 @@
+---
+title: "I finished my PhD!"
+date: "2026-05"
+slug: "ph-done"
+categories: ["Life Update"]
+description: ""
+summary:
+image: R0002640.jpg
+---
+
+**I completed my PhD in Plant Biology in May 2026 at the University of Georgia!**
+
+My dissertation was titled: "Phylogenomic Investigation of Polyploidy & Genome Evolution in Geranium/A Longitudinal Study of Critical Consciousness Development Among Latinas in STEM." I'm very grateful to my advisors, committee, and peers for all their support. I learned so much over the course of 5 years, and am very excited for what's next!
+
+::: {.post-image}
+![](R0002640.jpg){fig-alt="My PhD supervisors, Tati Russo-Tait & Jim Leebens-Mack, in front of the Miller Plant Sciences building!"}
+:::
