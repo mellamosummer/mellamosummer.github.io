@@ -8,7 +8,7 @@ format:
       sidebar-width: 200px
       margin-width: 200px
 about:
-  image: https://github.com/mellamosummer/mellamosummer.github.io/blob/master/about/summer.jpg
+  image: summer.jpg
   template: trestles
   id: hero-heading
   links:
