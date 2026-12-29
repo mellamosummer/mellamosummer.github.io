@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Summer Blanco</title>
+<link>https://summerblanco.com/blog/blog.html</link>
+<atom:link href="https://summerblanco.com/blog/blog.xml" rel="self" type="application/rss+xml"/>
+<description>Life updates and other things.</description>
+<generator>quarto-1.11.10</generator>
+<lastBuildDate>Mon, 01 Jun 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>I started a postdoc at the Field Museum in Chicago!</title>
+  <link>https://summerblanco.com/blog/2026-new-job/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>I moved to Chicago in late May, and <strong>started a postdoc at the Field Museum of Natural History</strong> with Dr.&nbsp;Felix Grewe. In my new role at the Grainger Bioinformatics Center, I’ll be using comparative genomics approaches to investigate what drives different reproductive modes in beard lichens (Usnea).</p>
+<div class="post-image">
+<p><img src="https://summerblanco.com/blog/2026-new-job/IMG_9035.JPG" class="img-fluid" alt="Summer and their father on the front steps of the Field Museum in Chicago!"></p>
+
+
+</div>
+
+ ]]></description>
+  <category>Life Update</category>
+  <guid>https://summerblanco.com/blog/2026-new-job/</guid>
+  <pubDate>Mon, 01 Jun 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://summerblanco.com/blog/2026-new-job/IMG_9035.JPG" medium="image" height="192" width="144"/>
+</item>
+<item>
+  <title>I finished my PhD!</title>
+  <link>https://summerblanco.com/blog/2026-phdone/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><strong>I completed my PhD in Plant Biology in May 2026 at the University of Georgia!</strong></p>
+<p>My dissertation was titled: “Phylogenomic Investigation of Polyploidy &amp; Genome Evolution in Geranium/A Longitudinal Study of Critical Consciousness Development Among Latinas in STEM.” I’m very grateful to my advisors, committee, and peers for all their support. I learned so much over the course of 5 years, and am very excited for what’s next!</p>
+<div class="post-image">
+<p><img src="https://summerblanco.com/blog/2026-phdone/R0002640.jpg" class="img-fluid" alt="My PhD supervisors, Tati Russo-Tait &amp; Jim Leebens-Mack, in front of the Miller Plant Sciences building!"></p>
+</div>
+
+
+
+ ]]></description>
+  <category>Life Update</category>
+  <guid>https://summerblanco.com/blog/2026-phdone/</guid>
+  <pubDate>Fri, 01 May 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://summerblanco.com/blog/2026-phdone/R0002640.jpg" medium="image" type="image/jpeg" height="216" width="144"/>
+</item>
+<item>
+  <title>Check out our commentary in Science!</title>
+  <dc:creator>Tati Russo-Tait</dc:creator>
+  <dc:creator>&lt;strong&gt;Summer Blanco&lt;/strong&gt;</dc:creator>
+  <dc:creator>Eduardo Bonilla-Silva</dc:creator>
+  <link>https://summerblanco.com/blog/2026-racial-ideology/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>A commentary in Science on how the Trump administration is weaponizing color-evasive ideology (i.e., “not seeing race”) to attack the civil rights of Black, Latino/a/e/x, Indigenous, Queer, Trans, and Disabled people.</p>
+<p>“<strong>US should reject color-blind racial ideology<strong>”</strong></strong></p><strong><strong>
+<div class="article-links">
+<p><a class="article-link" href="10.1126/science. ady795" aria-label="Open article DOI" target="_blank" rel="noopener"> <i class="fa-solid fa-link" aria-label="link"></i> <span> DOI </span> </a></p>
+</div>
+
+
+
+</strong></strong> ]]></description>
+  <category>Commentary</category>
+  <guid>https://summerblanco.com/blog/2026-racial-ideology/</guid>
+  <pubDate>Thu, 17 Jul 2025 05:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Check out our commentary in Nature!</title>
+  <dc:creator>Tati Russo-Tait</dc:creator>
+  <dc:creator>&lt;strong&gt;Summer Blanco&lt;/strong&gt;</dc:creator>
+  <dc:creator>Eduardo Bonilla-Silva</dc:creator>
+  <link>https://summerblanco.com/blog/2026-NHB-political-action/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>A call to action in response to the Trump administration’s and DOGE’s termination of research and workforce development grants related to diversity, equity, and inclusion (DEI).</p>
+<p>“<strong> Political action is now crucial for US scientists <strong>”</strong></strong></p><strong><strong>
+<div class="article-links">
+<p><a class="article-link" href="https://doi.org/10.1038/s41562-026-02406-7" aria-label="Open article DOI" target="_blank" rel="noopener"> <i class="fa-solid fa-link" aria-label="link"></i> <span> DOI </span> </a></p>
+</div>
+
+
+
+</strong></strong> ]]></description>
+  <category>Commentary</category>
+  <guid>https://summerblanco.com/blog/2026-NHB-political-action/</guid>
+  <pubDate>Sat, 01 Mar 2025 06:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
