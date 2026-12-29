@@ -60,7 +60,7 @@ listing:
 
       <a 
         class="link-primary" 
-        href="/Users/summerblanco/Desktop/Github/srb-blog/CV_12_22_2026.pdf"
+        href="CV_12_22_2026.pdf"
         title="Summer Blanco-CV"
         target="_blank"
         rel="noopener"
