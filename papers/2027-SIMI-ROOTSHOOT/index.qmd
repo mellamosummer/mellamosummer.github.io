@@ -24,7 +24,7 @@ While mentorship is widely recognized as a critical mechanism for supporting rac
 <div class="article-links">
   <a 
     class="article-link"
-    href="https://doi.org/10.7554/eLife.113705ß"
+    href="https://doi.org/10.7554/eLife.113705"
     aria-label="Open article DOI"
     target="_blank"
     rel="noopener"
